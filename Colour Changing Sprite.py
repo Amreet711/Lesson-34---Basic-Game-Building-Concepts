@@ -48,6 +48,8 @@ def main():
         pygame.draw.rect(screen, current_color,
 
         (x, y, Sw, Sh))
+        pygame.display.flip()
+        clock.tick(90)
     pygame.quit()
 if __name__ == "__main__":
     main()
